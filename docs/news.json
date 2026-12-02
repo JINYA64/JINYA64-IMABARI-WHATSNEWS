@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-01T11:08:02",
+  "generated_at": "2026-12-02T17:46:26",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-02",
+      "category": "お知らせ",
+      "title": "令和8年度　今治市職員採用試験D日程第２次試験合格発表について（今治市採用情報サイト）",
+      "summary": "（外部サイトの情報です）詳細はリンク先をご確認ください。",
+      "url": "https://public-connect.jp/employer/102412/news/list"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "募集・イベント",
+      "title": "「はじめての終活講座」は定員に達したため、受付を終了しました。",
+      "summary": "もしもの時に備えて、今できる準備から始めませんか。今治市では、将来に対する不安を少しでも取り除き、安心して生活するために、終活サポートに取り組みます。",
+      "url": "https://www.city.imabari.ehime.jp/fukusis/shukatsu/"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "お知らせ",
+      "title": "公民館で勉強や読書をしませんか？",
+      "summary": "年間を通して、中学生以上の生徒さんに公民館の空いている部屋を”自習室”として開放します。",
+      "url": "https://www.city.imabari.ehime.jp/sgakusyuu/kominkan/studyroom/"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "お知らせ",
+      "title": "今治市立図書館ホームページ停止のお知らせ（12月7日 9時～13時予定）",
+      "summary": "開館時間・休館日・蔵書等に関するお問い合わせは、直接各図書館までお願いします。",
+      "url": "https://www.city.imabari.ehime.jp/sgakusyuu/tosho/"
+    },
     {
       "date": "2026-12-01",
       "category": "お知らせ",
@@ -71,55 +99,6 @@
       "title": "フェリー「第二せきぜん」の運航について（令和8年12月1日（火曜日）から全便の通常運航を再開）",
       "summary": "船員不足により、令和8年4月1日から毎週月曜日及び木曜日を運休しておりましたフェリー「第二せきぜん」につきまして、令和8年12月1日（火曜日）から全便の通常運航を再開いたします。 運休期間中は、地域住民の皆様をはじめ、ご利用の皆様に多大なご不便とご迷惑をおかけしましたことを深くお…",
       "url": "https://www.city.imabari.ehime.jp/kotsus/tosen/sekizen/"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "入札・プロポーザル",
-      "title": "令和8年度「公の施設」の管理に係る指定予定者の選定結果（公募施設）について",
-      "summary": "各施設の選定審議会の審査の概要等を公表しています。詳細は担当課にお問い合わせください。",
-      "url": "https://www.city.imabari.ehime.jp/gyousei/siteikanri/siteikanri-r08/kekka_koubo.html"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "お知らせ",
-      "title": "令和8年度「公の施設」の管理に係る指定予定者の選定結果（特命指定施設）について",
-      "summary": "施設の設置目的や性質によって特別な理由がある場合においては、指定管理者に適当と認められる団体を公募によらず選考（特命指定）します。 特命指定しようとする施設について、各施設の特命指定の理由と選定審議会の審査の概要等を公表しています。詳細は担当課にお問い合わせください。",
-      "url": "https://www.city.imabari.ehime.jp/gyousei/siteikanri/siteikanri-r08/kekka_tokumei.html"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "募集・イベント",
-      "title": "令和9年4月採用 パートタイム会計年度任用職員（事務補助）の募集について",
-      "summary": "地方公務員法、地方自治法等が改正され、令和2年4月1日から新たな制度として会計年度任用職員制度が開始され、これまで嘱託職員や臨時職員、パート職員として任用されてきた職は、会計年度任用職員制度に基づく職へ移行しました。 今回募集の職（事務補助）は、パソコンを用いた資料作成、データ入…",
-      "url": "https://www.city.imabari.ehime.jp/jinji/boshu_kaikeinendo/jimu/"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "お知らせ",
-      "title": "令和8年度　12月補正予算を掲載しました。",
-      "summary": "※容量が大きいため、読み込みにお時間がかかります。 令和8年度 当初予算（一般会計）（PDF 82.6MB）",
-      "url": "https://www.city.imabari.ehime.jp/zaisei/yosan/"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "お知らせ",
-      "title": "広報いまばり（12月号）を掲載しました。",
-      "summary": "2026年12月号の全ページ一括ダウンロード（PDF 13.5MB） 映画『汝、星のごとく』鑑賞者の声を紹介（PDF 1.46MB）",
-      "url": "https://www.city.imabari.ehime.jp/kouhou/koho/202612/"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "お知らせ",
-      "title": "民生委員による見守り活動のご案内",
-      "summary": "今治市では、住み慣れた地域で安心して暮らしていただけるよう、65歳以上のおひとり暮らしの方を対象に、民生委員がご自宅を訪問し、日頃の生活の様子やお困りごと、緊急連絡先などを確認して、見守り台帳を整備しています。 日頃から民生委員とつながりを持つことで、困ったときに相談しやすくなり…",
-      "url": "https://www.city.imabari.ehime.jp/fukusis/minsei/mimamori.html"
-    },
-    {
-      "date": "2026-11-25",
-      "category": "お知らせ",
-      "title": "消費者トラブルに関する最新の情報を更新しました。",
-      "summary": "消費生活相談員等が消費者トラブルにあった消費者からの相談を受け付け、解決のためにアドバイスし、必要に応じ事業者との間に立ってあっせんを行うほか、消費者トラブルに関する最新の情報等についての普及・啓発等により、消費者被害の未然・拡大防止のための取組を行っています。",
-      "url": "https://www.city.imabari.ehime.jp/siminsankaku/shohiseikatu/"
     }
   ]
 }
