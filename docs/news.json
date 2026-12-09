@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-08T07:50:55",
+  "generated_at": "2026-12-09T07:01:38",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-09",
+      "category": "お知らせ",
+      "title": "12月の定例教育委員会について",
+      "summary": "教育委員会の会議（定例・臨時会）を傍聴しませんか。※ただし、委員会は非公開となる場合があります。詳しくは教育大綱推進課までお問い合わせください。",
+      "url": "https://www.city.imabari.ehime.jp/kyouikut/osirase.html#teireikai"
+    },
     {
       "date": "2026-12-08",
       "category": "お知らせ",
@@ -17,11 +24,11 @@
       "url": "https://www.city.imabari.ehime.jp/sports/yoyaku/"
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "category": "お知らせ",
-      "title": "【みなと交流センター　はーばりー】【再メンテナンス】PHP脆弱性対応に係る公共施設予約システムの一時停止について",
-      "summary": "公共施設予約システムについて、以下のとおり再メンテナンスが実施されます。 PHP脆弱性に対応した修正パッチの適用のため、メンテナンス中はシステム全体が使用できません。新規予約申込や予約状況の確認などは、メンテナンス終了までお待ちください。 利用者の皆様にはご迷惑をおかけしますが、…",
-      "url": "https://www.city.imabari.ehime.jp/kouwan/info/019/"
+      "title": "令和9年度　開発行為許可申請書の提出締切日について",
+      "summary": "開発許可制度は、都市計画区域、準都計画区域及びその周辺地域において、無秩序な市街化を防止するとともに一定の開発行為について公共施設や排水設備等必要な整備を義務付けるなど良質な宅地水準を確保することを目的としている制度です。 開発行為をしようとする者は、あらかじめ今治市長の許可を受…",
+      "url": "https://www.city.imabari.ehime.jp/kenchiku/kyoka/#totiriyouchousa"
     },
     {
       "date": "2026-12-07",
@@ -50,27 +57,6 @@
       "title": "パートタイム会計年度任用職員（給食調理員）の募集（学校給食課）（PDF 121KB）",
       "summary": "（PDF資料）詳細は今治市サイトのPDFをご確認ください。",
       "url": "https://www.city.imabari.ehime.jp/jinji/boshu_kaikeinendo/R08-13.pdf"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "お知らせ",
-      "title": "令和8年度　今治市職員採用試験D日程第２次試験合格発表について（今治市採用情報サイト）",
-      "summary": "（外部サイトの情報です）詳細はリンク先をご確認ください。",
-      "url": "https://public-connect.jp/employer/102412/news/list"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "募集・イベント",
-      "title": "「はじめての終活講座」は定員に達したため、受付を終了しました。",
-      "summary": "もしもの時に備えて、今できる準備から始めませんか。今治市では、将来に対する不安を少しでも取り除き、安心して生活するために、終活サポートに取り組みます。",
-      "url": "https://www.city.imabari.ehime.jp/fukusis/shukatsu/"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "お知らせ",
-      "title": "公民館で勉強や読書をしませんか？",
-      "summary": "年間を通して、中学生以上の生徒さんに公民館の空いている部屋を”自習室”として開放します。",
-      "url": "https://www.city.imabari.ehime.jp/sgakusyuu/kominkan/studyroom/"
     }
   ]
 }
