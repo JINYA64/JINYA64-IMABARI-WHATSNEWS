@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-10T10:42:28",
+  "generated_at": "2026-12-11T11:44:22",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-11",
+      "category": "お知らせ",
+      "title": "集団健診の追加健診を実施します。",
+      "summary": "健（検）診は、自分自身の身体の変化を確認するため、健康づくりに向き合うために実施されるものです。また、生活習慣病、がん等の早期発見・早期治療につながります。 詳しい内容・日程等は、健診カレンダーでご確認ください。健診カレンダー（PDF 926KB）",
+      "url": "https://www.city.imabari.ehime.jp/kenkou/tokuteikensin/#ukekata"
+    },
     {
       "date": "2026-12-10",
       "category": "お知らせ",
@@ -43,13 +50,6 @@
       "title": "消費者トラブルに関する最新の情報を更新しました。",
       "summary": "消費生活相談員等が消費者トラブルにあった消費者からの相談を受け付け、解決のためにアドバイスし、必要に応じ事業者との間に立ってあっせんを行うほか、消費者トラブルに関する最新の情報等についての普及・啓発等により、消費者被害の未然・拡大防止のための取組を行っています。",
       "url": "https://www.city.imabari.ehime.jp/siminsankaku/shohiseikatu/"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "募集・イベント",
-      "title": "市営住宅空き住戸の活用希望者の募集（地域対応活用）について",
-      "summary": "市営住宅の空き住戸を、地域の課題解決に役立つ住宅として民間事業者が活用する仕組み（地域対応活用）を進めています。 住宅の確保に課題を抱える市内事業者・団体を対象に、市営住宅の活用希望者を募集します。",
-      "url": "https://www.city.imabari.ehime.jp/jutaku/info/chiikitaiou/"
     }
   ]
 }
