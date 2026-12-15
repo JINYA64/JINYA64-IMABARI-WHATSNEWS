@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-14T10:08:55",
+  "generated_at": "2026-12-15T16:10:52",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-15",
+      "category": "お知らせ",
+      "title": "インフルエンザによる学級閉鎖等の状況（市立小・中学校）について",
+      "summary": "市立小・中学校の、インフルエンザ様疾患による学級閉鎖等の状況についてお知らせします。",
+      "url": "https://www.city.imabari.ehime.jp/gakukyou/info_influenza/"
+    },
     {
       "date": "2026-12-14",
       "category": "お知らせ",
@@ -15,13 +22,6 @@
       "title": "防健ウォークを開催します。（2026年1月30日開催）",
       "summary": "歩いて学ぶまちの発見 もしもに備えよう！ 災害は忘れた頃にやってくるみんなで「もしも」に備えよう津波到達まで161分はーばりーからアシさとまで歩いてみよう！対象：愛媛県内にお住まいの方定員：先着50名（定員になり次第、受付終了）コース：今治港～アシックス里山スタジアム（約7.5k…",
       "url": "https://www.city.imabari.ehime.jp/event/?a=708"
-    },
-    {
-      "date": "2026-12-14",
-      "category": "お知らせ",
-      "title": "インフルエンザによる学級閉鎖等の状況（市立小・中学校）について",
-      "summary": "市立小・中学校の、インフルエンザ様疾患による学級閉鎖等の状況についてお知らせします。",
-      "url": "https://www.city.imabari.ehime.jp/gakukyou/info_influenza/"
     },
     {
       "date": "2026-12-11",
@@ -43,27 +43,6 @@
       "title": "12月の定例教育委員会について",
       "summary": "教育委員会の会議（定例・臨時会）を傍聴しませんか。※ただし、委員会は非公開となる場合があります。詳しくは教育大綱推進課までお問い合わせください。",
       "url": "https://www.city.imabari.ehime.jp/kyouikut/osirase.html#teireikai"
-    },
-    {
-      "date": "2026-12-08",
-      "category": "お知らせ",
-      "title": "ヘルスケアエンターテインメントアプリ「kencom」への不正アクセスとサービスの一時停止について",
-      "summary": "今治市が健康づくり応援ポイント事業で利用しているヘルスケアエンターテインメントアプリ「kencom（ケンコム）」について、本事業の委託事業者であるDeSCヘルスケア株式会社から、kencomが第三者による不正アクセスを受け、サービスを一時停止しているとの報告がありました。 利用者…",
-      "url": "https://www.city.imabari.ehime.jp/kenkou/info/009/"
-    },
-    {
-      "date": "2026-12-08",
-      "category": "お知らせ",
-      "title": "公共施設予約システムの不具合について",
-      "summary": "現在、公共施設予約システムにおいて、次の不具合が発生しております。 Gmailをご利用の方にメールが届かない",
-      "url": "https://www.city.imabari.ehime.jp/sports/yoyaku/"
-    },
-    {
-      "date": "2026-12-08",
-      "category": "お知らせ",
-      "title": "令和9年度　開発行為許可申請書の提出締切日について",
-      "summary": "開発許可制度は、都市計画区域、準都計画区域及びその周辺地域において、無秩序な市街化を防止するとともに一定の開発行為について公共施設や排水設備等必要な整備を義務付けるなど良質な宅地水準を確保することを目的としている制度です。 開発行為をしようとする者は、あらかじめ今治市長の許可を受…",
-      "url": "https://www.city.imabari.ehime.jp/kenchiku/kyoka/#totiriyouchousa"
     }
   ]
 }
