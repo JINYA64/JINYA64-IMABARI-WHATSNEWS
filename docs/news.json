@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-17T02:43:28",
+  "generated_at": "2026-12-18T01:40:28",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
+    {
+      "date": "2026-12-17",
+      "category": "お知らせ",
+      "title": "インフルエンザによる学級閉鎖等の状況（市立小・中学校）について",
+      "summary": "市立小・中学校の、インフルエンザ様疾患による学級閉鎖等の状況についてお知らせします。",
+      "url": "https://www.city.imabari.ehime.jp/gakukyou/info_influenza/"
+    },
     {
       "date": "2026-12-16",
       "category": "お知らせ",
@@ -17,13 +24,6 @@
       "url": "https://www.city.imabari.ehime.jp/kankou/info/matsu/"
     },
     {
-      "date": "2026-12-15",
-      "category": "お知らせ",
-      "title": "インフルエンザによる学級閉鎖等の状況（市立小・中学校）について",
-      "summary": "市立小・中学校の、インフルエンザ様疾患による学級閉鎖等の状況についてお知らせします。",
-      "url": "https://www.city.imabari.ehime.jp/gakukyou/info_influenza/"
-    },
-    {
       "date": "2026-12-14",
       "category": "お知らせ",
       "title": "今治市任期付職員採用試験（令和9年4月採用）について",
@@ -36,13 +36,6 @@
       "title": "防健ウォークを開催します。（2026年1月30日開催）",
       "summary": "歩いて学ぶまちの発見 もしもに備えよう！ 災害は忘れた頃にやってくるみんなで「もしも」に備えよう津波到達まで161分はーばりーからアシさとまで歩いてみよう！対象：愛媛県内にお住まいの方定員：先着50名（定員になり次第、受付終了）コース：今治港～アシックス里山スタジアム（約7.5k…",
       "url": "https://www.city.imabari.ehime.jp/event/?a=708"
-    },
-    {
-      "date": "2026-12-11",
-      "category": "お知らせ",
-      "title": "集団健診の追加健診を実施します。",
-      "summary": "健（検）診は、自分自身の身体の変化を確認するため、健康づくりに向き合うために実施されるものです。また、生活習慣病、がん等の早期発見・早期治療につながります。 詳しい内容・日程等は、健診カレンダーでご確認ください。健診カレンダー（PDF 926KB）",
-      "url": "https://www.city.imabari.ehime.jp/kenkou/tokuteikensin/#ukekata"
     }
   ]
 }
