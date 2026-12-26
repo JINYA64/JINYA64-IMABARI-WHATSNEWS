@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:44:15",
+  "generated_at": "2026-12-26T02:34:13",
   "source": "https://www.city.imabari.ehime.jp/whatsnew.html",
   "items": [
     {
@@ -8,6 +8,20 @@
       "title": "【大三島】お正月期間中の迂回路利用による渋滞緩和にご協力ください。",
       "summary": "お正月期間中は、大三島・大山祇神社周辺で交通渋滞が予測されます。期間中は、今治市大三島支所へ臨時駐車場を開設しております。迂回路をご利用の上、渋滞緩和にご協力ください。 今治市大三島支所臨時駐車場のご案内（PDF 4.4MB）",
       "url": "https://www.city.imabari.ehime.jp/shimanamis/info/omishima/"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "お知らせ",
+      "title": "【年末・年始】クリーンセンターなどへのごみの持ち込み",
+      "summary": "【年末・年始】家庭ごみの収集・受付、資源ステーション、動物死体の収集について（PDF 974KB） 毎年、年末は直接ごみを持ち込む方で大変混雑します。12月21日（月曜日）以降は混雑のため場内に入れない車で、搬入道路に渋滞が予想されます。 今治市以外で出たごみの持ち込みはできませ…",
+      "url": "https://www.city.imabari.ehime.jp/recycle/info/nenmatu/"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "お知らせ",
+      "title": "年末・年始の市役所業務について（PDF 921KB）",
+      "summary": "（PDF資料）詳細は今治市サイトのPDFをご確認ください。",
+      "url": "https://www.city.imabari.ehime.jp/kouhou/koho/202612/nenmatsunenshi.pdf"
     },
     {
       "date": "2026-12-24",
@@ -99,13 +113,6 @@
       "title": "「いま×みらい　ひろば」今治SUMPパネル展を開催しました。",
       "summary": "令和8年11月3日から11月22日の期間において、市内7ヶ所で「いま×みらい ひろば」今治SUMPパネル展を開催し、「いま」と「みらい」のくらしやそれを支える移動のことについて、ご意見をお聞きしました。 当日は多くの方にお立ち寄りいただき、貴重なご意見をいただきました。いただいた…",
       "url": "https://www.city.imabari.ehime.jp/tosisei/SUMP/imamirai-hiroba/"
-    },
-    {
-      "date": "2026-12-19",
-      "category": "お知らせ",
-      "title": "「食育の日」簡単レシピ12月「さといものクリーミーサラダ」を掲載しました。",
-      "summary": "旬の食材は栄養価が高く、おいしくいただけます。また、比較的安価で手に入れることができ経済的です。そんな旬の食材を使ったレシピをご紹介しています。あと一品欲しいとき、毎日の献立に困ったときなどにぜひご活用ください。 令和8年4月「ごぼうとレタスのあおのり和え」（PDF 287KB）",
-      "url": "https://www.city.imabari.ehime.jp/kenkou/shokuiku_recipe/"
     }
   ]
 }
